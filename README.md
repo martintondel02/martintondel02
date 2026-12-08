@@ -4,9 +4,7 @@
 
 **I build software you run yourself — and I try to claim only what you can check.**
 
-![Trondheim, Norway](https://img.shields.io/badge/Trondheim-Norway-0b7285?style=flat-square)
-![MTENK](https://img.shields.io/badge/company-MTENK-6d28d9?style=flat-square)
-![Rust · TypeScript · Python](https://img.shields.io/badge/stack-Rust%20%C2%B7%20TypeScript%20%C2%B7%20Python-334155?style=flat-square)
+![Trondheim, Norway](https://img.shields.io/badge/Trondheim-Norway-0b7285?style=flat-square) ![MTENK](https://img.shields.io/badge/company-MTENK-6d28d9?style=flat-square) ![Rust · TypeScript · Python](https://img.shields.io/badge/stack-Rust%20%C2%B7%20TypeScript%20%C2%B7%20Python-334155?style=flat-square)
 
 <sub>[What's shipping](#what-is-shipping-now) · [Live sites](#live-source-still-private) · [Everything else public](#everything-else-that-is-public) · [How I work](#how-i-work)</sub>
 
