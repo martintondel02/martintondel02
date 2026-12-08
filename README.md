@@ -4,7 +4,7 @@
 
 **I build software you run yourself — and I try to claim only what you can check.**
 
-![Trondheim, Norway](https://img.shields.io/badge/Trondheim-Norway-0b7285?style=flat-square) ![MTENK](https://img.shields.io/badge/company-MTENK-6d28d9?style=flat-square) ![Rust · TypeScript · Python](https://img.shields.io/badge/stack-Rust%20%C2%B7%20TypeScript%20%C2%B7%20Python-334155?style=flat-square)
+![Trondheim, Norway](https://img.shields.io/badge/Trondheim-Norway-0b7285?style=flat-square) ![MTENK](https://img.shields.io/badge/company-MTENK-6d28d9?style=flat-square) ![TypeScript · Rust · Python](https://img.shields.io/badge/stack-TypeScript%20%C2%B7%20Rust%20%C2%B7%20Python-334155?style=flat-square)
 
 <sub>[What's shipping](#what-is-shipping-now) · [Live sites](#live-source-still-private) · [Everything else public](#everything-else-that-is-public) · [How I work](#how-i-work)</sub>
 
@@ -55,11 +55,11 @@ The sites are public even where the code isn't yet. These are the ones running f
 
 | Project | What it is | Stack | Latest | License |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Radiadash](https://github.com/martintondel02/radiadash)** | Native Linux dashboard and spectrometer for the RadiaCode 110: live counts, dose, spectra, isotope candidates and geotagged survey maps | Rust · Tauri | [![release](https://img.shields.io/github/v/release/martintondel02/radiadash?style=flat-square&label=%20)](https://github.com/martintondel02/radiadash/releases) | MIT |
+| **[Radiadash](https://github.com/martintondel02/radiadash)** | Native Linux dashboard and spectrometer for the RadiaCode 110: live counts, dose, spectra, isotope candidates and geotagged survey maps | Rust · Tauri | v0.2.0 · Oct 2026 | MIT |
 | **[AirPlay for Linux](https://github.com/martintondel02/airplay-linux)** | Mirror a Fedora/GNOME Wayland desktop to an Apple TV — top-bar indicator, GTK4 app and an `install.sh` that builds doubletake; verified on a real Apple TV 4K | GNOME Shell · Python · GStreamer | source only · Oct 2026 | MIT + LGPL-3.0 |
-| **[MeshDeck](https://github.com/martintondel02/meshdeck)** | All-in-one Reticulum app: encrypted LXMF chat, file sharing and NomadNet-compatible page hosting. Interop tested against real NomadNet 1.4.4 (it hosts, MeshDeck browses) and official lxmf 1.2.1 — LXMF both directions, plus a real `lxmd` propagation node | Python | [![release](https://img.shields.io/github/v/release/martintondel02/meshdeck?style=flat-square&label=%20)](https://github.com/martintondel02/meshdeck/releases) | MIT |
+| **[MeshDeck](https://github.com/martintondel02/meshdeck)** | All-in-one Reticulum app: encrypted LXMF chat, file sharing and NomadNet-compatible page hosting. Interop tested against real NomadNet 1.4.4 (it hosts, MeshDeck browses) and official lxmf 1.2.1 — LXMF both directions, plus a real `lxmd` propagation node | Python | v0.2.0 · Oct 2026 | MIT |
 | **[Fluxbot](https://github.com/martintondel02/fluxbot)** | Self-hostable all-in-one Fluxer bot with a real web dashboard — levels, roles and community modules; works with any instance | TypeScript | source only · Oct 2026 | MIT |
-| **[mcgen](https://github.com/martintondel02/mcgen)** | Bit-exact Rust reimplementation of Minecraft's world-gen density layer inside a real NeoForge 1.21.1 server: 1,591,911 values identical, and openly ~5–6× slower than vanilla | Rust · JNI | [![release](https://img.shields.io/github/v/release/martintondel02/mcgen?style=flat-square&label=%20)](https://github.com/martintondel02/mcgen/releases) | GPL-3.0 |
+| **[mcgen](https://github.com/martintondel02/mcgen)** | Bit-exact Rust reimplementation of Minecraft's world-gen density layer inside a real NeoForge 1.21.1 server: 1,591,911 values identical, and openly ~5–6× slower than vanilla | Rust · JNI | v0.2.0 · Oct 2026 | GPL-3.0 |
 | **[Cove](https://github.com/martintondel02/cove)** | A self-hostable home for video, livestreams and photos: one owner, anyone with the link can watch. Phase 1 of 7 done and verified end to end; not ready to hand to a stranger yet | TypeScript | source only · Nov 2026 | AGPL-3.0 |
 | **[Hammerhead](https://github.com/martintondel02/hammerhead)** | Thin Tauri 2 desktop shell for Sharkord on Fedora/Linux. It always runs the web client your server ships, so there is no client/server version skew | Tauri · JavaScript | source only · Oct 2026 | MIT |
 | **[Sharkcord Client](https://github.com/martintondel02/sharkcordclient)** | Unofficial native client for Sharkord: shared Rust core with an egui desktop UI for Linux and Windows; the Android client is planned | Rust · egui | source only · Nov 2026 | MIT |
